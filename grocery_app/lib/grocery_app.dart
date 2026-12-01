@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/account_screen.dart';
+import 'package:grocery_app/home_screen.dart';
 
 class GroceryApp extends StatelessWidget {
   const GroceryApp({super.key});
@@ -8,7 +9,7 @@ class GroceryApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const AccountScreen(),
+      home: const HomeScreen(),
     );
   }
 }
